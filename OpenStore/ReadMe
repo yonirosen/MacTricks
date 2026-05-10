@@ -1,0 +1,7 @@
+
+crontab -e 
+
+<<<
+# check ejectable is open
+45 * * * * osascript  /Users/yoni/scripts/AppleScripts/StoreIsOpen.scpt
+>>>
