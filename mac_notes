@@ -1,0 +1,11 @@
+
+## Backup iphone to External drive
+1. Go to ~/Library/Application Support/MobileSync
+2. rm -rf Backup
+3. Connect external drive to mac
+4. Create ./Backup forder on your external drive
+5. ln -s /Volumes/YOUR_EXT_DRIVE/.../Backup ~/Library/Application\ Support/MobileSync
+6. connect your phone to mac
+7. In Finder, go to your Phone
+8. Under Generral tab , backups , keep "Back up all of the data to this Mac" selected 
+9. click Back up now
